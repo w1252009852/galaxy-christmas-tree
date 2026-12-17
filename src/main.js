@@ -2,6 +2,7 @@ import './style.css';
 import { Experience } from './scene/Experience.js';
 import { HandController } from './interaction/HandController.js';
 import { Controls } from './ui/Controls.js';
+import { setupCountdown } from './ui/Countdown.js';
 import { setupMobileLandscape } from './ui/MobileLandscape.js';
 import { SoundEngine } from './audio/SoundEngine.js';
 import { PhotoStore } from './storage/PhotoStore.js';
@@ -49,6 +50,7 @@ function showFatalError(msg) {
 }
 
 async function start() {
+  setupCountdown();
   const sound = new SoundEngine({ deferStart: true });
   const tryUnlockAudio = (e) => {
     if (e.target?.closest?.('#btn-sound, #btn-music-next')) return;

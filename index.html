@@ -27,6 +27,23 @@
     aria-label="圣诞祝福语，点击可修改"
   >Merry Christmas</h1>
 
+  <section id="countdown" class="countdown" role="timer" aria-live="off" aria-label="距离圣诞节倒计时">
+    <span class="countdown-spark" aria-hidden="true">✦</span>
+    <div class="countdown-content" aria-hidden="true">
+      <div id="countdown-caption" class="countdown-caption">距离圣诞节还有</div>
+      <div id="countdown-clock" class="countdown-clock">
+        <span class="cd-part"><span id="cd-days" class="cd-num">00</span><span class="cd-unit">天</span></span>
+        <span class="cd-part"><span id="cd-hours" class="cd-num">00</span><span class="cd-unit">时</span></span>
+        <span class="cd-part"><span id="cd-minutes" class="cd-num">00</span><span class="cd-unit">分</span></span>
+        <span class="cd-part"><span id="cd-seconds" class="cd-num">00</span><span class="cd-unit">秒</span></span>
+      </div>
+      <div id="countdown-celebrate" class="countdown-celebrate hidden">
+        <span class="cd-celebrate-main">圣诞快乐</span>
+        <span class="cd-celebrate-sub">今天就是圣诞节 · Merry Christmas</span>
+      </div>
+    </div>
+  </section>
+
   <div class="toolbar" role="toolbar" aria-label="圣诞树控制栏">
     <button id="btn-rotate" class="tool-btn icon-btn" title="暂停/继续旋转 (Space)" aria-label="暂停自动旋转">❚❚</button>
     <button id="btn-replay" class="tool-btn icon-btn" title="重播开场动画 (I)" aria-label="重播开场动画">✦</button>
