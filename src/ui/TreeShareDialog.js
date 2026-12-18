@@ -3,7 +3,7 @@ import {
 } from '../storage/TreeShare.js';
 import { renderTreeSharePoster } from './TreeSharePoster.js';
 
-const SHARER_NAME_KEY = 'galaxy_tree_sharer_name';
+const SHARER_NAME_KEY = 'christmas_tree_sharer_name';
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
